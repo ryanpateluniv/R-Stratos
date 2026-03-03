@@ -1,0 +1,67 @@
+.statusbar {
+  height: var(--statusbar-height);
+  background: rgba(4,13,26,0.98);
+  border-top: 1px solid var(--border-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  flex-shrink: 0;
+  z-index: 100;
+}
+
+.statusbar-feeds {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.feed-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.feed-label {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+}
+
+.feed-status {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--accent-green);
+  letter-spacing: 0.05em;
+}
+
+.statusbar-center {
+  flex: 2;
+  text-align: center;
+  overflow: hidden;
+}
+
+.status-ticker {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  opacity: 0.6;
+}
+
+.statusbar-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.legal-note {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+  opacity: 0.5;
+}

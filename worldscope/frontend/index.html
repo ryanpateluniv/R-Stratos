@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>R-Stratos — OSINT Intelligence Globe</title>
+  <meta name="description" content="Open Source Intelligence Globe — real-time global event monitoring using public data" />
+  <meta name="theme-color" content="#020810" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Globe.gl via CDN -->
+  <script src="https://unpkg.com/globe.gl@2"></script>
+
+  <!-- Preconnect to APIs -->
+  <link rel="preconnect" href="https://restcountries.com" />
+  <link rel="preconnect" href="https://api.openweathermap.org" />
+
+  <style>
+    /* Critical CSS to prevent FOUC */
+    html { background: #020810; }
+    body { margin: 0; overflow: hidden; }
+    #root { width: 100vw; height: 100vh; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
